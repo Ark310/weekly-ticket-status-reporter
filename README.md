@@ -65,7 +65,7 @@ python weekly_ticket_reporter.py
 | 2026-05-26 | Portfolio pass: hard-coded company name moved to `INTERNAL_ORG_FILTER`, sheets renamed from Part1–4, bare excepts narrowed, `requirements.txt`. |
 | 2026-09 | v3 rebuild: dated history and this README. |
 
-**Known quirk:** the bucket labelled *91–150 Days Delayed* only covers 91–120 days, and 121–200 falls into *151–200*. It was left as in the original, which was written to match the manual pivot. Change the thresholds in `bucket_days()` if you don't need parity with it.
+**Bucket fix (Sep 2026):** the original mirrored the manual pivot exactly, including its off-by-range threshold: *91–150 Days Delayed* only covered 91–120 days, so tickets 121–150 days late were reported under *151–200*. `bucket_days()` now uses 150 as the upper bound, so every bucket matches its label.
 
 History note: never under git. Commits were rebuilt from file modification times, with the company name replaced by a placeholder.
 
