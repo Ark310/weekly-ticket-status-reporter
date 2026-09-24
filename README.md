@@ -71,7 +71,7 @@ History note: never under git. Commits were rebuilt from file modification times
 
 ## 🤖 Built with AI
 
-- **Original tool (January 2026):** written with an AI chat assistant. No session logs survive, so there are no session counts.
+- **Original tool (January 2026):** written with ChatGPT. ChatGPT conversation logs were not kept, so there are no session counts.
 - **Claude Code:** the May–June 2026 portfolio pass (configurable org filter, sheet names) and the September 2026 rebuild (dated history, sanitization scan: clean, this README).
 - **Commits:** 4, each with a `Co-Authored-By: Claude` trailer. **Tests:** none. `python -m py_compile` passes.
 
