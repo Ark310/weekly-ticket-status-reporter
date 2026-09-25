@@ -9,11 +9,28 @@ A small Tkinter tool that turns two ticket exports into the weekly delivery-stat
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 ![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-D97757?logo=anthropic&logoColor=white)
 
+<!-- showcase:banner:start -->
+> 🧭 Part of **Abdul Raqeeb Khatri's portfolio**: [📂 Hub](https://github.com/Ark310/portfolio) · [🌐 Site](https://ark310.github.io) · [💼 Experience](https://github.com/Ark310/experience)
+<!-- showcase:banner:end -->
+
 ## Overview
 
 Every week the support lead reported on the open enhancement and bug backlog: how many tickets were past their internal target date and by how much, how many were on track, how many still had no date, and where the delays sat by project and client. The numbers came from a pivot table rebuilt by hand from the portal's export each week.
 
 This tool reproduces that pivot in one click. Pick the main open-tickets export and the overdue export, type in last week's five headline numbers, and it writes a four-sheet workbook with the week-over-week change already calculated.
+
+<!-- showcase:why-impact:start -->
+## 💡 Why I Built It
+
+Each week the support lead rebuilt a pivot table by hand to report delayed, on-time and undated tickets.
+
+## 📈 Impact
+
+- The weekly pivot became one click, with week-over-week change already calculated.
+- Fixed a bucket bug inherited from the manual pivot: tickets 121–150 days late had been reported in the wrong bucket.
+
+`4-sheet workbook` · `1 click`
+<!-- showcase:why-impact:end -->
 
 ## Features
 
@@ -78,6 +95,14 @@ History note: never under git. Commits were rebuilt from file modification times
 ## License
 
 MIT, see [LICENSE](LICENSE).
+
+<!-- showcase:footer:start -->
+---
+
+<p align="center"><a href="https://github.com/Ark310/portfolio">← Back to the portfolio hub</a> · <a href="https://ark310.github.io">Interactive site</a> · <a href="https://github.com/Ark310/experience">Experience</a></p>
+
+**Related projects:** [Weekly Time Reports](https://github.com/Ark310/weekly-time-reports) · [Resource Matrix](https://github.com/Ark310/resource-matrix) · [Support Portal Dashboard Widgets](https://github.com/Ark310/support-portal-dashboard-widgets)
+<!-- showcase:footer:end -->
 
 ## Author
 
